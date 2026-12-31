@@ -2,7 +2,7 @@ Welcome to my GitHub, My name is Koan!
 
 ## About myself:
 
-- 💼 Currently working as an intern at AIR INSTITUTE Valladolid as an IoT developer
+- 💼 Currently working as an IT technician at Animal Data Analytics
 - 🔭 Technician in Microcomputer Systems and Networks, and currently finishing my studies as a senior technician in multiplatform application programming
 - 🌱 Interested by the low level programming by my self 
 - 📫 You can contact me by this email: officialbykoan@gmail.com
